@@ -1,16 +1,9 @@
-<!--
-使用方法：
-1. 把本文件内容整体替换 zhoucan01/zhoucan01 仓库里的 README.md（在 GitHub 网页上直接编辑即可）
-2. 把【】里的占位内容替换成真实信息
-3. 不要放 GitHub 统计图卡片（你当前公开贡献较少，图会很难看）
--->
-
 # Hi, I'm zhoucan01 👋
 
-**【中文名】 · 【学校】在读 · RoboMaster【战队名】战队 · 哨兵/电控 方向**
+**周灿** · 武汉工程大学在读 · RoboMaster「鹦鹉螺 Nautilus」战队 · 哨兵 / 电控方向
 
-> RoboMaster 哨兵机器人开发者，上下位机通吃：ROS 2 导航/决策（上位机）+ STM32 电控（下位机）。
-> 正在求职【嵌入式软件 / 机器人软件 / 自动驾驶软件】方向。
+> RoboMaster 哨兵机器人开发者，上下位机通吃：ROS 2 导航 / 决策（上位机）+ STM32 电控（下位机）。
+> 求职方向：嵌入式软件 / 机器人软件 / 自动驾驶软件。
 
 ![ROS2](https://img.shields.io/badge/ROS2-Humble-blue)
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?logo=cplusplus)
@@ -26,9 +19,9 @@
 
 | 方向 | 内容 |
 | --- | --- |
-| **机器人导航（上位机）** | ROS 2 Humble、Navigation2、Costmap 插件开发、BehaviorTree.CPP、点云 SLAM/定位（Point-LIO 系、Livox）、Gazebo 仿真（rmoss） |
-| **嵌入式（下位机）** | STM32F4/F3（HAL / FreeRTOS）、CAN / RoboMaster 裁判系统协议、云台/底盘控制、超级电容/无线充电控制、Keil → CMake+Ninja 工具链重构 |
-| **工程化** | Git 分支管理、GitHub CI（colcon / pre-commit / docker）、文档驱动调试（每个项目带 README / 设计文档） |
+| **机器人导航（上位机）** | ROS 2 Humble、Navigation2、Costmap 插件开发、BehaviorTree.CPP、点云 SLAM / 定位（Point-LIO 系、Livox）、Gazebo 仿真（rmoss） |
+| **嵌入式（下位机）** | STM32F4/F3（HAL / FreeRTOS）、CAN / RoboMaster 裁判系统协议、云台 / 底盘控制、超级电容 / 无线充电控制、Keil → CMake+Ninja 工具链重构 |
+| **工程化** | Git 分支管理、GitHub Actions 工作流、CMake/Ninja 构建脚本、文档化调试习惯（README / 设计文档） |
 
 ## 📌 精选项目
 
@@ -38,8 +31,8 @@ RoboMaster 哨兵上位机全链路：**点云定位 → NAV2（自研隧道代�
 → 演示视频：🎬【放 B 站链接 / 仓库内 demo.mp4】
 
 ### 2. [sentry_cmake_version](https://github.com/zhoucan01/sentry_cmake_version) — STM32 电控固件 Keil→CMake 重构
-把 Keil MDK 大型工程完整迁移到 **CMake + Ninja（GCC / Clang 双工具链）**：EKF 姿态估计、麦克纳姆/全向底盘、云台随动、裁判系统、Nautilus Vision 通信等。
-→ 代表"把别人留下的工程废墟重构到能 CI"的能力。
+把 Keil MDK 大型工程完整迁移到 **CMake + Ninja（GCC / Clang 双工具链）**：EKF 姿态估计、麦克纳姆 / 全向底盘、云台随动、裁判系统、Nautilus Vision 通信等。
+→ 体现"把历史 Keil 工程迁移到现代 CMake 构建、让代码可复现可维护"的工程能力。
 
 ### 3. [wireless_power](https://github.com/zhoucan01/wireless_power) — STM32F334 超级电容 / 无线充电切换控制
 HRTIM 高精度 PWM + 双通道 MOS 无缝切换（死区处理、软启动、PID 重初始化），带设计文档（`README_switch_change.md`）。
@@ -49,15 +42,16 @@ MinGW-w64 + CMake 从源码构建 Eclipse Paho（C/C++），跑通 pub/sub 与 P
 
 ## 🏆 经历与成绩
 
-- 【学校 · 战队 · 赛季】——【你的角色，如：哨兵导航负责人 / 电控负责人】
-- 【成绩：分区赛 / 国赛名次】
-- 【其他：技术栈迁移、带队、开源等】
+- 武汉工程大学「鹦鹉螺 Nautilus」RoboMaster 战队，2025 / 2026 赛季
+  - 2025 赛季：哨兵负责人
+  - 2026 赛季：副队长
+- RoboMaster 联盟赛：2025 亚军 · 2026 冠军
+- RoboMaster 超级对抗赛：连续两年进入国赛，2025 赛季哨兵单项全国第六
 
 ## 📮 联系我
 
-- 邮箱：【3068395661@qq.com】
-- 【B 站 / 知乎 / 博客（可选）】
+- 邮箱：3068395661@qq.com
 
 ---
 
-*保持更新中：赛季代码沉淀见上方仓库，欢迎 Star / 交流。*
+*赛季代码持续沉淀中，欢迎 Star / 交流。*
