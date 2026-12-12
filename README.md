@@ -4,6 +4,7 @@
 
 > 嵌入式软件方向：MCU 固件（STM32 / ESP32 + FreeRTOS）、电机与运动控制、
 > 整机产品固件（LVGL / BLE / Wi-Fi / OTA）。
+> 飞书作品集 https://my.feishu.cn/wiki/Do4CwaNuSiDWsMkzO0tcaijK6xm
 >
 > 求职方向：**嵌入式软件（运动控制 / 整机固件 / 车载）**
 
